@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Audip Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="player">
+
+    <h1>Audio Player</h1>
+
+    <audio id="audio">
+        <source src="RickRoll.MP3" type="audio/mpeg">
+    </audio>
+
+    <div class="buttons">
+        <button onclick="playAudio()">
+            <img src="play.png" alt="Play">
+        </button>
+
+        <button onclick="pauseAudio()">
+            <img src="pause.png" alt="Pause">
+        </button>
+
+        <button onclick="toggleMute()">
+            <img src="mute.png" alt="Mute">
+        </button>
+
+        <button onclick="toggleLoop(event)">
+            <img src="loop.png" alt="Loop">
+        </button>
+    </div>
+
+    <div class="controls">
+        <label>Volume</label>
+        <input type="range" id="volumeSlider" min="0" max="1" step="0.01" value="1">
+    </div>
+
+    <p id="timeDisplay">Playback Time: 0.0 sec</p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
